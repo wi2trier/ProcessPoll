@@ -467,7 +467,7 @@ images:
 
 deploy:ssh:
   extends: .deploy-base
-  image: alpine:3.24
+  image: alpine:3.25
   rules:
     - if: $DEPLOY_VIA_SSH == "true" && $CI_COMMIT_TAG
       when: manual
